@@ -1,23 +1,23 @@
-# Release manifest SHA-256: c918e4fbc92a51507e47b922d4e93af836d707996d820ad67de1fbd9cbba3f2d
+# Release manifest SHA-256: 9455b00d37ddd8c65ff40591ece52701329d6f167d84dc3550103d3e6db13d3d
 class RexImSelect < Formula
   desc "Switch input sources for Vim, Neovim and shells locally or over Rex"
   homepage "https://github.com/nshcr/rex-im-select"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     url "https://github.com/nshcr/rex-im-select/releases/download/v#{version}/rex-im-select-macos-universal.tar.gz"
-    sha256 "95ab419dd688e6fc26e8a0fe2526342d8a40d6b6a941f54de058199a23f0f8dc"
+    sha256 "74999035b2539787d047a6daa1024cc771d47ab39b02e80121a906f04de8b0ae"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nshcr/rex-im-select/releases/download/v#{version}/rex-im-select-linux-aarch64.tar.gz"
-      sha256 "9e4d6d1b9566d4407b5b3aeb28b2c684651e17e5c3a888ac90141dad76ed6ee5"
+      sha256 "c9f2f4f280774112881d2a75bd14441ed1772326fbf85270ed4a698c4634b9c1"
     end
     on_intel do
       url "https://github.com/nshcr/rex-im-select/releases/download/v#{version}/rex-im-select-linux-x86_64.tar.gz"
-      sha256 "86aa52711ca4a057d82370ead6dc1eba262f13882527b9061f12a53060bf7740"
+      sha256 "0f6891f4a0badb721732685bcf65c6dbc4bf68713f3d8e3293268bb535dccd81"
     end
   end
 
